@@ -10,15 +10,14 @@
 
 ## 💫 About Me
 
-- 👨‍💻 I am a 17-year-old Backend Developer  
+- 👨‍💻 I am a 18-year-old Backend Developer
+- 🎓 Study PDP University
 - 🏢 Currently working at Digital Laboratory as a Backend Developer  
 - 🔧 Building robust and scalable web applications  
-- 🎓 Passionate about coding and learning new technologies  
 - ✅ Completed 5 real-world projects with real teamwork  
 - 🧼 Focused on writing clean, efficient, and maintainable code  
 - 🌍 Interested in open-source and community-driven development  
 - 🧠 Always challenging myself to grow and solve complex problems  
-- 🔗 Reach me on [@Hamidulla_Nishonboyev](https://t.me/Hamidulla_Nishonboyev)
 
 ---
 
